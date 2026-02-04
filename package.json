@@ -1,0 +1,54 @@
+{
+  "name": "alpha-hunter",
+  "version": "2.0.0",
+  "description": "Self-sustaining crypto alpha research agent. Earns USDC via x402.",
+  "main": "scripts/alpha-hunter.js",
+  "bin": {
+    "alpha-hunter": "scripts/alpha-hunter.js",
+    "alpha-api": "scripts/alpha-api.js",
+    "alpha-sentiment": "scripts/sentiment-analyzer.js",
+    "alpha-solana": "scripts/solana-analyzer.js"
+  },
+  "scripts": {
+    "start": "node scripts/alpha-hunter.js",
+    "serve": "node scripts/alpha-api.js",
+    "scan": "node scripts/alpha-hunter.js scan",
+    "daily": "node scripts/alpha-hunter.js daily-alpha",
+    "sentiment": "node scripts/sentiment-analyzer.js",
+    "price": "node scripts/solana-analyzer.js price",
+    "market": "node scripts/solana-analyzer.js market",
+    "test": "node scripts/alpha-hunter.js scan --topic 'test' --hours 1"
+  },
+  "keywords": [
+    "ai-agent",
+    "crypto",
+    "alpha",
+    "solana",
+    "x402",
+    "openclaw",
+    "hackathon"
+  ],
+  "author": "Claw",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/prateektripathi/alpha-hunter"
+  },
+  "homepage": "https://github.com/prateektripathi/alpha-hunter",
+  "bugs": {
+    "url": "https://github.com/prateektripathi/alpha-hunter/issues"
+  },
+  "metadata": {
+    "openclaw": {
+      "emoji": "🔮",
+      "category": "research",
+      "chains": ["solana"],
+      "x402": true,
+      "earnings_model": "self-sustaining",
+      "hackathon": "solana-colosseum-2026"
+    }
+  }
+}
